@@ -11,7 +11,7 @@ offsets), confirm every probe hit by comparing all bytes, and compact kept
 lines in place into the tail of the same buffer — the answer is a single
 subarray, with no decoded strings and no second copy of the text. The hash
 covers every byte of each line, so structured lines that share a prefix and
-suffix (template log lines, same-prefix identifiers) do not cluster.
+suffix (template log lines, same-prefix identifiers) do not bunch up.
 
 ## Run it
 

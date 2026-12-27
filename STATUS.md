@@ -25,7 +25,7 @@ SIAP SUBMIT — menunggu agen utama. Bundle transkrip belum dibuat (langkah agen
   ends+centre saja membuat 37.743 baris template len-23 di practice
   mendarat di 345 slot (probe rata-rata 16,9/baris); full-coverage
   menurunkannya ke 1,13. Tanpa avalanche terakhir, baris angka murni
-  clustering (probe 6,44 di synthetic numbers vs 1,10 dengan avalanche).
+  bunching (probe 6,44 di synthetic numbers vs 1,10 dengan avalanche).
 - Compare exact semua byte + LF penutup (hash sama tidak pernah cukup).
 - Kompaksi in-place dari belakang; tabel menyimpan start terkompaksi.
   Copy: word-register len<=8, loop byte mundur 9-32, Buffer.copy >32.

@@ -17,7 +17,7 @@ import fs from 'node:fs';
 // a centre while varying elsewhere (template log lines, identifiers with a
 // common beginning): tens of thousands of distinct lines would land in a
 // few hundred slots. A final multiply avalanche keeps digit-only lines
-// from clustering. Hash equality never decides sameness: a probe hit is
+// from bunching up. Hash equality never decides sameness: a probe hit is
 // confirmed by comparing all bytes plus the terminating LF.
 
 const MASKS = [0, 255, 65535, 16777215, -1];
